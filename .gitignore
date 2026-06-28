@@ -1,5 +1,5 @@
-/home/cslow/My_Project/ROS2_RandomWorldMapping/ros2_ws/build/
-/home/cslow/My_Project/ROS2_RandomWorldMapping/ros2_ws/install/
-/home/cslow/My_Project/ROS2_RandomWorldMapping/ros2_ws/log/
-/home/cslow/My_Project/ROS2_RandomWorldMapping/ros2_ws/saved_images/
-/home/cslow/My_Project/ROS2_RandomWorldMapping/ros2_ws/LogFile/
+ros2_ws/build/
+ros2_ws/install/
+ros2_ws/log/
+ros2_ws/saved_images/
+ros2_ws/LogFile/
